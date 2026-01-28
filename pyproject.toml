@@ -1,0 +1,20 @@
+[project]
+name = "finance-tracker"
+version = "0.1.0"
+description = "CLI finance tracker"
+readme = "README.md"
+requires-python = ">=3.12"
+dependencies = [
+    "pyrefly>=0.20.2",
+    "pytest>=8.4.0",
+    "pytest-cov>=6.1.1",
+    "rich>=14.2.0",
+    "ruff>=0.12.0",
+    "typer>=0.20.0",
+]
+
+[project.scripts]
+finance-tracker = "finance.cli:app"
+
+[tool.uv]
+package = true
