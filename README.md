@@ -34,7 +34,7 @@ This project uses `uv` for fast and efficient package management.
 ### 1. Clone the repository
 
 ``` bash
-git clone <your-repo-url>
+git clone https://github.com/nsqrtn/finance-tracker.git
 cd finance-tracker
 ```
 
